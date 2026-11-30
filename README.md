@@ -8,12 +8,23 @@ Generates a complete textual snapshot of a project's source code and directory s
 
 To install the package from [PyPI](https://pypi.org/project/project_snapshot_generator/), follow the instructions below:
 
+### With pip
 
 ```bash
 pip install --upgrade project_snapshot_generator
 ```
 
 Execute `which project-snapshot-generator` to see where it was installed, probably in `/home/USERNAME/.local/bin/project-snapshot-generator`.
+
+### With pipx (recommended for desktop applications)
+
+```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
+pipx install project_snapshot_generator
+```
+
+If you need to upgrade later: `pipx upgrade project_snapshot_generator`
 
 ### Using
 

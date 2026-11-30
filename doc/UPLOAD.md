@@ -5,7 +5,7 @@ Generates a complete textual snapshot of a project's source code and directory s
 ## Upload to PYPI
 
 ```bash
-pip install --upgrade pkginfo twine packaging
+pip install --upgrade pkginfo twine packaging build
 
 cd src
 python -m build
